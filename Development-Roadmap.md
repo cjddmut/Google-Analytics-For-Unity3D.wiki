@@ -7,6 +7,7 @@ Crossed out items means this feature has been implemented and is now available i
 * Add support for sessions.
 * Add more options for custom dimensions and metrics. Allow them to be used for more than just hit types.
 * Add queuing for reattempting sending events if internet connectivity is dropped.
+* Add generic ga() interface to allow advance users to send any command they want.
 
 
 #Future Feature Ideas#
