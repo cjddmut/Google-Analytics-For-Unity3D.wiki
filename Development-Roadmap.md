@@ -3,7 +3,7 @@
 Crossed out items means this feature has been implemented and is now available in the [develop branch](https://github.com/cjddmut/Google-Universal-Analytics-For-Unity3D/tree/develop).
 
 * Add support for screen views.
-* --Add support for user IDs.--
+* ~~Add support for user IDs.~~
 * Add support for sessions.
 * Add more options for custom dimensions and metrics. Allow them to be used for more than just hit types.
 * Add queuing for reattempting sending events if internet connectivity is dropped.
