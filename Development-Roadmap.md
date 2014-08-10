@@ -1,11 +1,13 @@
 #UAUnity v0.2.0 Features Plan#
 
+Crossed out items means this feature has been implemented and is now available in the [develop branch](https://github.com/cjddmut/Google-Universal-Analytics-For-Unity3D/tree/develop).
+
 * Add Support for User IDs and sessions.
 * Add more options for custom dimensions and metrics. Allow them to be used for more than just hit types.
 * Add queuing for reattempting sending events if internet connectivity is dropped.
 
 
-#UAUnity Feature Ideas for Future Implementation#
+#Future Feature Ideas#
 
 * Offline caching so unsent event persist through game sessions.
 * Full protocol support (commerce, social, ect...).
