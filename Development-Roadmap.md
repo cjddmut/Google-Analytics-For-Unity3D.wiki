@@ -6,7 +6,7 @@ Crossed out items means this feature has been implemented and is now available i
 * ~~Add support for user IDs.~~
 * ~~Add support for sessions.~~
 * ~~Add persistent metrics and dimensions.~~
-* Add queuing for reattempting sending events if internet connectivity is dropped.
+* ~~Add queuing for reattempting sending events if internet connectivity is dropped~~.
 
 
 #Future Feature Ideas#
