@@ -17,3 +17,4 @@ Crossed out items means this feature has been implemented and is now available i
 * API for auto gathering common platform information.
 * Correct header information in post data to appropriately identify platform.
 * MonoBehaviour components that can be dropped for common analytics (game session play length, game object life length, ect...).
+* Persist generated client IDs.
